@@ -1,14 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 84">
-  <g fill="#FFB81C">
-    <path d="M52.5 22.5 55 10.5c.3-1.4 2-1.8 2.9-.7L66 19.5l8.1-9.7c.9-1.1 2.6-.7 2.9.7l2.5 12Z"/>
-    <rect x="52.5" y="23.5" width="27" height="3.6" rx="1.8"/>
-    <circle cx="55.6" cy="8.6" r="2.6"/>
-    <circle cx="66" cy="6.6" r="3"/>
-    <circle cx="76.4" cy="8.6" r="2.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="92 88 328 328"><defs>
+    <!-- Gradiente da Coroa -->
+    <linearGradient id="tef-crownGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE68A"/>
+      <stop offset="50%" stop-color="#FFB81C"/>
+      <stop offset="100%" stop-color="#D98800"/>
+    </linearGradient>
+    <!-- Gradiente das Pérolas -->
+    <radialGradient id="tef-pearlGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF4C2"/>
+      <stop offset="45%" stop-color="#FFD04D"/>
+      <stop offset="100%" stop-color="#D98800"/>
+    </radialGradient>
+    <!-- Gradiente E Coral -->
+    <linearGradient id="tef-coralGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A7A"/>
+      <stop offset="50%" stop-color="#EE6C5B"/>
+      <stop offset="100%" stop-color="#CF4938"/>
+    </linearGradient>
+    <!-- Gradiente E Amarelo -->
+    <linearGradient id="tef-yellowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE584"/>
+      <stop offset="50%" stop-color="#F6C945"/>
+      <stop offset="100%" stop-color="#D89B12"/>
+    </linearGradient>
+    <!-- Gradiente E Menta -->
+    <linearGradient id="tef-mintGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7AEED0"/>
+      <stop offset="50%" stop-color="#4FCFAE"/>
+      <stop offset="100%" stop-color="#28A482"/>
+    </linearGradient>
+    <!-- Highlight sutil superior para profundidade tátil -->
+    <linearGradient id="tef-topSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Path geométrico de um E ExtraBold/Black arredondado (caixa 92 x 136)
+         barra vertical largura 30, barras horizontais altura 27, barra central mais curta (76 vs 92) -->
+    <path id="tef-letterE" d="
+      M 14 0
+      H 80
+      A 12 12 0 0 1 92 12
+      V 15
+      A 12 12 0 0 1 80 27
+      H 31
+      V 54
+      H 68
+      A 11.5 11.5 0 0 1 79.5 65.5
+      V 67.5
+      A 11.5 11.5 0 0 1 68 79
+      H 31
+      V 109
+      H 80
+      A 12 12 0 0 1 92 121
+      V 124
+      A 12 12 0 0 1 80 136
+      H 14
+      A 14 14 0 0 1 0 122
+      V 14
+      A 14 14 0 0 1 14 0
+      Z
+    "/>
+  </defs><!-- COROA (largura ~142px, simétrica 0°, 3 pontas com pérolas, assentada ~15px acima do E central) -->
+  <g transform="translate(256, 128)">
+    <!-- Corpo da coroa com base suavemente curvada -->
+    <path d="
+      M -57 52
+      L -66 10
+      C -67 5, -61 2, -57 6
+      L -27 32
+      L -4 -6
+      C -2 -10, 2 -10, 4 -6
+      L 27 32
+      L 57 6
+      C 61 2, 67 5, 66 10
+      L 57 52
+      Q 0 43, -57 52
+      Z
+    " fill="url(#tef-crownGrad)"/>
+    <!-- Highlight na borda superior da coroa -->
+    <path d="
+      M -57 52
+      L -66 10
+      C -67 5, -61 2, -57 6
+      L -27 32
+      L -4 -6
+      C -2 -10, 2 -10, 4 -6
+      L 27 32
+      L 57 6
+      C 61 2, 67 5, 66 10
+      L 57 52
+      Q 0 43, -57 52
+      Z
+    " fill="url(#tef-topSheen)"/>
+    <!-- Faixa base curvada acompanhando o arco do E central -->
+    <path d="
+      M -58 60
+      Q 0 51, 58 60
+      A 6 6 0 0 1 56 72
+      Q 0 63, -56 72
+      A 6 6 0 0 1 -58 60
+      Z
+    " fill="url(#tef-crownGrad)"/>
+    <!-- 3 Pérolas no topo das pontas (Ellen, Elena e Estela) -->
+    <circle cx="-62" cy="-2" r="9.5" fill="url(#tef-pearlGrad)"/>
+    <circle cx="0" cy="-19" r="11.5" fill="url(#tef-pearlGrad)"/>
+    <circle cx="62" cy="-2" r="9.5" fill="url(#tef-pearlGrad)"/>
   </g>
-  <g fill="none" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M35 36.5H16.5a3 3 0 0 0-3 3V68a3 3 0 0 0 3 3H35 M14 53.7h17" stroke="#EE6C5B"/>
-    <path d="M78.5 36.5H60a3 3 0 0 0-3 3V68a3 3 0 0 0 3 3h18.5 M57.5 53.7h16.5" stroke="#F6C945"/>
-    <path d="M122 36.5h-18.5a3 3 0 0 0-3 3V68a3 3 0 0 0 3 3H122 M101 53.7h17" stroke="#4FCFAE"/>
+  <!-- TRÍADE DE E's (gap curto 12px; E central 10% maior e elevado em arco)
+       Largura total: 92 (coral) + 12 + 101.2 (amarelo, scale 1.10) + 12 + 92 (menta) = 309.2 px
+       x início = (512 - 309.2)/2 = 101.4
+       Coral: x=101.4, y=236 (altura 136 -> bottom 372)
+       Amarelo (scale 1.10 -> 101.2 x 149.6): x=205.4, y=218 (bottom 367.6 — levemente elevado em arco!)
+       Menta: x=318.6, y=236 (altura 136 -> bottom 372) -->
+  <g>
+    <!-- E Coral (esquerda) -->
+    <g transform="translate(101.4, 236)">
+      <use href="#tef-letterE" fill="url(#tef-coralGrad)"/>
+      <use href="#tef-letterE" fill="url(#tef-topSheen)"/>
+    </g>
+    <!-- E Amarelo (centro, 10% maior e elevado) -->
+    <g transform="translate(205.4, 217) scale(1.10)">
+      <use href="#tef-letterE" fill="url(#tef-yellowGrad)"/>
+      <use href="#tef-letterE" fill="url(#tef-topSheen)"/>
+    </g>
+    <!-- E Menta (direita) -->
+    <g transform="translate(318.6, 236)">
+      <use href="#tef-letterE" fill="url(#tef-mintGrad)"/>
+      <use href="#tef-letterE" fill="url(#tef-topSheen)"/>
+    </g>
   </g>
 </svg>
